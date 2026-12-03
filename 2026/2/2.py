@@ -27,6 +27,3 @@ for k, v in collect.items():
 gold += 5 * (len(collect) - 1) - (6 - len(collect))
 
 print(gold)
-
-
-# 5761
