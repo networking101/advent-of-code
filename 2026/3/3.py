@@ -1,7 +1,5 @@
-import collections
-
 with open("input", "r") as fp:
-    grid = [list(x) for x in [line.strip() for line in fp]]
+    grid = [[x for x in line.strip()] for line in fp]
 
 y_max = len(grid)
 x_max = len(grid[0])
