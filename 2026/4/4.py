@@ -1,8 +1,6 @@
 with open("input", "r") as fp:
     lines = [line.strip() for line in fp]
 
-colors = "roygbv"
-
 def twod_transpose(barcode, instruction_size):
     output = [[] for _ in range(instruction_size)]
 
@@ -22,11 +20,8 @@ def check_barcode(transpose):
 
 silver = 0
 for line in lines:
-    this_count = 0
     for i in range(1, len(line) + 1):
-        res = False
-        res = check_barcode(twod_transpose(line, i))
-        if res:
+        if check_barcode(twod_transpose(line, i)):
             silver += i
             break
 print(silver)
@@ -34,9 +29,7 @@ print(silver)
 gold = 0
 line = "".join(lines)
 for i in range(1, len(line) + 1):
-    res = False
-    res = check_barcode(twod_transpose(line, i))
-    if res:
+    if check_barcode(twod_transpose(line, i)):
         gold += i
         break
 print(gold)
