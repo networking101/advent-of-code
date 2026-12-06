@@ -1,4 +1,3 @@
-import itertools
 from copy import deepcopy
 
 with open("input", "r") as fp:
